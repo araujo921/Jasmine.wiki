@@ -1,1 +1,1 @@
-#Welcome to the Jasmine wiki!#
+#Welcome to the Jasmine persistence framework#
