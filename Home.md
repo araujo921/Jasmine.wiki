@@ -41,3 +41,5 @@ Da mesma forma que **Deletar Objetos**, para atualizar os mesmos precisam ser pe
 
 ### Substituir Objetos
 Substituição de objetos é diferente de atualizar os mesmos, pois ao substituir o objeto, a sua chave interna gerada com `@Oid` é alterada para a chave do objeto substituído e, o objeto substituto é removido do database. A substituição de objetos é feita através do método `replace` de `JasmineDB`, esse método recebe dois argumentos, o primeiro é a chave do objeto, gerada através da anotação `@Oid`, o segundo argumento é o objeto substituto, lembrando que se esse objeto existe no database, o mesmo será removido e a sua chave interna será alterada para a chave recebida como primeiro argumento de `update`.
+
+`jasmineDB.replace(chaveDoObjetoSubstituido, objetoSubstituto);`
