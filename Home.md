@@ -16,7 +16,7 @@ Salvar objetos é simples embora seja preciso seguir algumas regras, na verdade 
 `jasmineDB.add(meuObjetoSerializado);`
 
 ### Pesquisar Objetos
-Jasmine define uma camada de pesquisa simples e descomplicada. Para realizar uma pesquisa é necessário conseguir uma instância da interface `Criteria` e em seguida caso seja necessário criar filtros `Criterion`. Esses filtros `Criterion` são passados para o método set de `Criteria`. E por último após a definição dos filtros Criterion basta invocar o método `query` de `Criteria` para conseguir um objeto `Result` que dará acesso ao método `objects` que retornará uma coleção de objetos, podendo a mesma está vazia caso não seja retornado nenhum objeto.
+**Jasmine** define uma camada de pesquisa simples e descomplicada. Para realizar uma pesquisa é necessário conseguir uma instância da interface `Criteria` e em seguida caso seja necessário criar filtros `Criterion`. Esses filtros `Criterion` são passados para o método set de `Criteria`. E por último após a definição dos filtros Criterion basta invocar o método `query` de `Criteria` para conseguir um objeto `Result` que dará acesso ao método `objects` que retornará uma coleção de objetos, podendo a mesma está vazia caso não seja retornado nenhum objeto.
 
 Objetos `Criterion` são construídos através de `Restrictions` que contém métodos estáticos para a construção de filtros `Criterion`. Esses métodos estáticos na maioria das vezes recebem como argumentos uma `String` e um `Object` representando o nome da propriedade que deseja ser acessada e o valor dessa propriedade, respectivamente.
 
@@ -30,7 +30,7 @@ Objetos `Criterion` são construídos através de `Restrictions` que contém mé
 
 
 ### Deletar Objetos
-Em Jasmine os objetos para serem deletados primeiro precisam ser pesquisados, só então os mesmos podem ser deletados. Para deletar objetos basta apenas invocar o método `remove` de `JasmineDB`.
+Em **Jasmine** os objetos para serem deletados primeiro precisam ser pesquisados, só então os mesmos podem ser deletados. Para deletar objetos basta apenas invocar o método `remove` de `JasmineDB`.
 
 `jasmineDB.remove(objetoASerDeletado);`
 
