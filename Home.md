@@ -11,7 +11,7 @@ Esse passo é relativamente simples, não é preciso criar nada de fato, apenas 
 `JasmineDB jasmineDB = Jasmine.INSTANCE.open("diretorioDeResidenciasDoDatabase");`
 
 ### Salvar Objetos
-Salvar objetos é simples embora seja preciso seguir algumas regras, na verdade existe uma regra fundamental que o objeto a ser persistido deve implementar a interface `java.io.Serializable`, além disso, na definição de métodos da classe, deve conter um que seja anotado com `@Oid` que é uma anotação que identifica o método que retornará uma chave única para o objeto a ser salvo.
+Salvar objetos é simples embora seja preciso seguir algumas regras, na verdade existe uma regra fundamental que o objeto a ser persistido deve seguir, implementar a interface `java.io.Serializable`, além disso, na definição de métodos da classe, deve conter um que seja anotado com `@Oid` que é uma anotação que identifica o método que retornará uma chave única para o objeto a ser salvo.
  
 `jasmineDB.add(meuObjetoSerializado);`
 
