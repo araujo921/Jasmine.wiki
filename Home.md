@@ -8,7 +8,7 @@ Usar Jasmine é muito fácil, não é preciso configurações e nada disso, bast
 ### Criar Database
 Esse passo é relativamente simples, não é preciso criar nada de fato, apenas especificar o diretório de residência do database. Para isso é utilizado a interface **Jasmine** e a sua constante **INSTANCE** para obter uma instância de **JasmineDB**.
 
-`JasmineDB jasmineDB = Jasmine.INSTANCE.open("diretorioDeResidenciasDoDatabase");`
+`JasmineDB jasmineDB = Jasmine.INSTANCE.open("diretorioDeResidenciaDoDatabase");`
 
 ### Salvar Objetos
 Salvar objetos é simples embora seja preciso seguir algumas regras, na verdade existe uma regra fundamental que o objeto a ser persistido deve seguir, implementar a interface `java.io.Serializable`, além disso, na definição de métodos da classe, deve conter um que seja anotado com `@Oid`, que é uma anotação que identifica o método que retornará uma chave única para o objeto a ser salvo.
