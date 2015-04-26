@@ -13,7 +13,7 @@ Esse passo é relativamente simples, não é preciso criar nada de fato, apenas 
 ### Salvar Objetos
 Salvar objetos é simples embora seja preciso seguir algumas regras, na verdade existe uma regra fundamental que o objeto a ser persistido deve seguir, implementar a interface `java.io.Serializable`, além disso, na definição de métodos da classe, deve conter um que seja anotado com `@Oid`, que é uma anotação que identifica o método que retornará uma chave única para o objeto a ser salvo.
  
-`jasmineDB.add(meuObjetoSerializado);`
+`jasmineDB.save(meuObjetoSerializado);`
 
 ### Pesquisar Objetos
 **Jasmine** define uma camada de pesquisa simples e descomplicada. Para realizar uma pesquisa é necessário conseguir uma instância da interface `Criteria` e em seguida caso seja necessário criar filtros `Criterion`. Esses filtros `Criterion` são passados para o método set de `Criteria`. E por último após a definição dos filtros `Criterion`, basta invocar o método `query` de `Criteria` para conseguir um objeto `Result` que dará acesso ao método `objects` que retornará uma coleção de objetos, podendo a mesma ser vazia caso nenhum objeto seja encontrado.
