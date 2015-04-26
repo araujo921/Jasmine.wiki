@@ -30,14 +30,14 @@ Objetos `Criterion` são construídos através de `Restrictions` que contém mé
 
 
 ### Deletar Objetos
-Em **Jasmine** os objetos para serem deletados primeiro precisam ser pesquisados, só então os mesmos podem ser deletados. Para deletar objetos basta apenas invocar o método `remove` de `JasmineDB`.
+Em **Jasmine** os objetos para serem deletados primeiro precisam ser pesquisados, só então os mesmos podem ser deletados. Para deletar objetos basta apenas invocar o método `remove` de `JasmineDB`, esse método recebe dois argumentos, o primeiro é a chave do objeto obtido pelo método anotado com `@Oid`, o segundo é o próprio objeto a ser removido. Caso a remoção seja realizada com sucesso, `remove` retorna o objeto removido, caso contrário, retornará `null`, pois o chave informada não foi encontrada. 
 
-`jasmineDB.remove(objetoASerDeletado);`
+`jasmineDB.remove(chaveDoObjetoASerDeletado, objetoASerDeletado);`
 
 ### Atualizar Objetos
 Da mesma forma que **Deletar Objetos**, para atualizar os mesmos precisam ser pesquisados antes de serem atualizados. Em **Jasmine** você primeiro pesquisa o objeto, altera o que precisa ser alterado e em seguida o atualiza no database invocando o método `update` de `JasmineDB`. O método `update` recebe dois argumentos, o primeiro é a chave do objeto conseguido através do método que foi anotado com `@Oid` e, o segundo é o próprio objeto alterado. Caso a alteração seja realizada com sucesso, `update` retornará o objeto antes da alteração, o que permite verificar a diferença entre os objetos, caso contrário retornará `null`, pois a chave informada não foi encontrada.
 
-`jasmineDB.update(chaveDoObjetoAserAtualizado, objetoASerAtualizado);`
+`jasmineDB.update(chaveDoObjetoASerAtualizado, objetoASerAtualizado);`
 
 ### Substituir Objetos
 Substituição de objetos é diferente de atualizar os mesmos, pois ao substituir o objeto, a sua chave interna gerada com `@Oid` é alterada para a chave do objeto substituído e, o objeto substituto é removido do database. A substituição de objetos é feita através do método `replace` de `JasmineDB`, esse método recebe dois argumentos, o primeiro é a chave do objeto, gerada através da anotação `@Oid`, o segundo argumento é o objeto substituto, lembrando que se esse objeto existe no database, o mesmo será removido e a sua chave interna será alterada para a chave recebida como primeiro argumento de `update`.
